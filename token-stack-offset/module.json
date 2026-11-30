@@ -1,0 +1,19 @@
+{
+  "id": "token-stack-offset",
+  "title": "Token Stack Visual Offset",
+  "description": "Visually offsets overlapping tokens and their selection interfaces without affecting vision or lighting.",
+  "version": "3.29.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "15"
+  },
+  "authors": [
+    {
+      "name": "Custom Module"
+    }
+  ],
+  "esmodules": [
+    "scripts/offset.js"
+  ]
+}

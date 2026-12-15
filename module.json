@@ -15,5 +15,8 @@
   ],
   "esmodules": [
     "scripts/offset.js"
-  ]
+  ],
+  "url": "https://github.com/CubeMatz/Token-stack-offset-",
+  "manifest": "https://github.com/CubeMatz/Token-stack-offset-/releases/latest/download/module.json",
+  "download": "https://github.com/CubeMatz/Token-stack-offset-/releases/download/1.0/module.zip"
 }
